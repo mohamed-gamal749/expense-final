@@ -1,0 +1,1 @@
+Place your Google Service Account JSON file here as 'drive-sa.json'. Steps: 1) Enable Drive API in Google Cloud; 2) Create service account; 3) Create JSON key; 4) Share your target Drive folder with service account email; 5) put folder id in .env as DRIVE_FOLDER_ID=your_folder_id
